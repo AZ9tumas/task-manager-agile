@@ -1,0 +1,247 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f3f5;
+    color: #222;
+}
+
+input,
+textarea,
+select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.btn {
+    padding: 8px 14px;
+    background-color: #2f6fed;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #2459c7;
+}
+
+.btn-grey {
+    background-color: #888;
+}
+
+.btn-grey:hover {
+    background-color: #666;
+}
+
+.btn-small {
+    padding: 4px 8px;
+    background-color: #eee;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.link {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #2f6fed;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.red {
+    color: #d64545;
+}
+
+.error {
+    color: #d64545;
+    margin: 0;
+}
+
+.message {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.login-page {
+    display: flex;
+    justify-content: center;
+    padding-top: 80px;
+}
+
+.login-box {
+    width: 320px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-box h2 {
+    margin: 0;
+}
+
+.switch {
+    text-align: center;
+    font-size: 14px;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 24px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.header h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.username {
+    margin-right: 12px;
+}
+
+.board-page {
+    padding: 24px;
+}
+
+.board-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.board-top h2 {
+    margin: 0;
+}
+
+.board {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.column {
+    flex: 1;
+    background-color: #e4e6ea;
+    border-radius: 6px;
+    padding: 12px;
+    min-height: 200px;
+}
+
+.column h3 {
+    margin-top: 0;
+}
+
+.empty {
+    color: #777;
+}
+
+.task {
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.task-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.task-top h4 {
+    margin: 0;
+}
+
+.task-desc {
+    color: #555;
+    font-size: 14px;
+}
+
+.task-date {
+    color: #777;
+    font-size: 13px;
+}
+
+.task-buttons {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.priority {
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    color: white;
+}
+
+.low {
+    background-color: #3f9142;
+}
+
+.medium {
+    background-color: #c98a00;
+}
+
+.high {
+    background-color: #d64545;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form {
+    width: 400px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form h2 {
+    margin-top: 0;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+@media (max-width: 700px) {
+    .board {
+        flex-direction: column;
+    }
+
+    .column {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
